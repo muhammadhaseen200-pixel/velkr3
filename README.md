@@ -20,3 +20,4 @@ Notes:
 - The metallic hero object is CSS-rendered, not a downloaded video or heavy 3D model.
 - Contact links use the details previously provided. Get parent/guardian approval before publishing personal contact details publicly.
 - This is a static site; it does not include a backend, client login, CMS or form database.
+\n\n## About section update\nThe original VELKR landing page is preserved. A new About section has been added with email, WhatsApp, and Instagram links. The site remains a static frontend; contact links open the visitor's email, WhatsApp, or Instagram app/site.\n
